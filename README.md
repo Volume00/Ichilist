@@ -11,7 +11,7 @@ Press <kbd>Ctrl</kbd>+<kbd>C</kbd> anywhere and it lands in your list. Paste the
   <a href="https://sublimearts.io/en/shop/ichilist?utm_source=github&utm_medium=readme&utm_campaign=ichilist">Website</a>
 </p>
 
-![Ichilist capturing copied names into a list, with duplicates skipped](images/01-capture.png)
+![Ichilist in action: names copied with Ctrl+C land in a list, then paste into a form one click at a time](images/demo.gif)
 
 ## Stop switching windows forty times
 
@@ -21,6 +21,8 @@ And you only find out you copied something twice much later.
 Ichilist is the list that fills itself.
 
 ## Collect
+
+![Ichilist capturing copied names into a list, with duplicates skipped](images/01-capture.png)
 
 Turn **Capture** on for a list and keep working. Every copy you make, in any program, is added to it.
 
