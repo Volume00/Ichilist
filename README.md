@@ -7,6 +7,8 @@ Press <kbd>Ctrl</kbd>+<kbd>C</kbd> anywhere and it lands in your list. Paste the
   <a href="https://github.com/Volume00/Ichilist/releases/latest"><b>⬇ Download for Windows</b></a>
   &nbsp;·&nbsp;
   14-day free trial
+  &nbsp;·&nbsp;
+  <a href="https://sublimearts.io/en/shop/ichilist?utm_source=github&utm_medium=readme&utm_campaign=ichilist">Website</a>
 </p>
 
 ![Ichilist capturing copied names into a list, with duplicates skipped](images/01-capture.png)
@@ -75,6 +77,7 @@ Made for Windows 11. It also installs on Windows 10 (version 1809 or later), 64-
 
 Everything works for **14 days**, no account and no card. After that your lists stay readable, searchable and exportable,
 while capture, adding items and paste out need a licence. One payment, no subscription, 2 PCs per key.
+[Get a licence on the Ichilist page](https://sublimearts.io/en/shop/ichilist?utm_source=github&utm_medium=readme&utm_campaign=ichilist).
 
 ## Questions
 
